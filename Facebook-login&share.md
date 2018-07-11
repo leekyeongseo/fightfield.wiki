@@ -21,4 +21,4 @@ Welcome to the fightfield wiki!
 * Save Changes 누르기
 * localhost말고 ngrok으로 띄웠던, https://로 시작하는 주소로 접속하면 페북 로그인 & 공유 버튼 작동!!!!!!
 
-## ngrok 으로 https:// 로 시작하는 주소 받고, 이것을 App Domains에 입력하고 Save Changes하는 작업은 매번 해야함 ㅠ-ㅠ 일단은
+## ngrok 으로 https:// 로 시작하는 주소 받고, 이것을 App Domains에 입력하고 Save Changes하는 작업은 매번 해야함 ㅠ-ㅠ AWS에 정식 도메인 등록하기전까지 일단은..
