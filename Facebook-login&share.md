@@ -5,7 +5,7 @@ Welcome to the fightfield wiki!
 * 다운로드 받은 파일 압축 풀고, 작업 폴더(fightfield) 안으로 이동
 ![](https://imageshack.com/a/img921/7210/dc2exp.png)
 * 터미널 한개로는 fightfield 폴더안에서 `rails s` 실행하여 localhost 띄어놓기
-* 윗줄의 rails 실행중인 상태에서! 다른 터미널 한개로는, fightfield 폴더안으로 이동한 후에 `./ngrok http 3000` 입력
+* 윗줄의 rails 실행중인 상태에서! 다른 터미널 한개로는, fightfield 폴더안으로 이동한 후에 `./ngrok http 3000` 입력 + 엔터!
 ![](https://imageshack.com/a/img921/6109/jVKvdr.png)
 * 빨간색 부분으로 표시한 부분, http 말고 https로 시작하는 주소 **복사해놓기**.localhost대신 이걸로 접속.
 * 두 개의 터미널에서 계속 서버 유지!
